@@ -3,13 +3,14 @@
 
 # Anes Naimi
 
-### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=550&lines=Cloud+Engineer+%40+Huawei;Cloud+Infrastructure+Engineer;DevOps+%26+Cloud-Native+Enthusiast" alt="Typing SVG" />
+### <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=38B2AC&center=true&vCenter=true&width=550&lines=Cloud+Engineer;DevOps+%26+Cloud-Native+Enthusiast" alt="Typing SVG" />
 
 Cloud Engineer, focused on enterprise cloud infrastructure, cloud operations, and virtualization. Interested in building reliable infrastructure, automating operations, and exploring cloud-native technologies.
 
 </div>
 
 ---
+<div align="center">
 
 ## Languages and Tools
 
@@ -28,6 +29,8 @@ Cloud Engineer, focused on enterprise cloud infrastructure, cloud operations, an
 [![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+
+</div>
 
 ---
 
@@ -58,5 +61,7 @@ Cloud Engineer, focused on enterprise cloud infrastructure, cloud operations, an
 ## Connect with Me
 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnesIDAW)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anes-naimi/)
 
 </div>
+
